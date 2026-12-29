@@ -1,0 +1,43 @@
+<!-- Summen -->
+<div class="totals d-flex flex-wrap mb-4">
+  <div>
+    <span class="total-label">Energie gesamt</span>
+    <span class="total-value">{{ service.totalKwh | number:'1.0-1' }} kWh</span>
+  </div>
+  <div>
+    <span class="total-label">Kosten gesamt</span>
+    <span class="total-value">{{ service.totalPrice | currency:'EUR ':'symbol':'1.2-2' }}</span>
+  </div>
+  <div>
+    <span class="total-label">Ladungen</span>
+    <span class="total-value">{{ service.chargings.length }}</span>
+  </div>
+</div>
+
+<!-- Tabelle mit allen Ladungen -->
+<div class="table-responsive" *ngIf="service.chargings.length > 0">
+  <table class="table align-middle">
+    <thead>
+      <tr>
+        <th>Datum</th>
+        <th>Auto</th>
+        <th class="text-end">kWh</th>
+        <th class="text-end">Kosten</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let c of service.chargings; let i = index">
+        <td class="text-nowrap">{{ c.date | date:'dd.MM.yyyy' }}</td>
+        <td>{{ c.car }}</td>
+        <td class="text-end">{{ c.kwh }}</td>
+        <td class="text-end text-nowrap">{{ c.price | currency:'EUR ':'symbol':'1.2-2' }}</td>
+        <td class="text-end">
+          <button type="button" class="btn btn-sm btn-outline-secondary" title="Löschen" aria-label="Löschen" (click)="service.remove(i)">X</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p class="text-secondary" *ngIf="service.chargings.length === 0">Noch keine Ladungen. Trag die erste Ladung ein.</p>
