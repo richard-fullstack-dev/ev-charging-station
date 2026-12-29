@@ -1,27 +1,35 @@
-# ELadestation
+# Ladeprotokoll
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.2.0.
+Kleine Übungs-App: Ladungen von Firmenautos erfassen und die Kosten sehen.
 
-## Development server
+## Funktionen
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Alle Ladungen in einer Tabelle (Datum, Auto, kWh, Kosten)
+- Neue Ladung eintragen und löschen
+- Summe von Energie und Kosten
+- Die Daten bleiben im Browser gespeichert (localStorage)
 
-## Code scaffolding
+## Technik
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Angular 17, TypeScript, Bootstrap
 
-## Build
+## Starten
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+```
+npm install
+ng serve
+```
 
-## Running unit tests
+## Zusammenarbeit mit KI
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Bei diesem Projekt habe ich zum ersten Mal direkt in einem Repository mit einer KI zusammengearbeitet (Claude Code von Anthropic).
 
-## Running end-to-end tests
+**Meine Aufgaben:** Idee und Thema, Vorgaben für Technik und Stil, Git-Ablauf festlegen, Pull Requests mergen.
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+**Aufgaben der KI:** Code schreiben, Build und Funktionen testen, Commits und Pull Requests erstellen.
 
-## Further help
+**Ablauf:** Jeder Teil hat einen eigenen Branch mit kleinen Commits. Danach kommt er über einen Pull Request in den `main`. So bleibt jeder Schritt nachvollziehbar, und man sieht, was von der KI kommt und was von mir.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+![Pull Request mit Commits von Claude, gemergt von Richard](docs/pull-request.png)
+
+Meine anderen Projekte findest du auf meinem [GitHub-Profil](https://github.com/richard-fullstack-dev).
