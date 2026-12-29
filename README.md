@@ -1,27 +1,25 @@
-# ELadestation
+# Ladeprotokoll
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.2.0.
+Kleine Übungs-App: Ladungen von Firmenautos erfassen und die Kosten sehen.
 
-## Development server
+## Funktionen
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Alle Ladungen in einer Tabelle (Datum, Auto, kWh, Kosten)
+- Neue Ladung eintragen und löschen
+- Summe von Energie und Kosten
+- Die Daten bleiben im Browser gespeichert (localStorage)
 
-## Code scaffolding
+## Technik
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Angular 17, TypeScript, Bootstrap
 
-## Build
+## Starten
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+```
+npm install
+ng serve
+```
 
-## Running unit tests
+## KI-Einsatz
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Idee und Thema sind von mir. Den Code hat eine KI (Claude) nach meinen Vorgaben geschrieben, im Stil meiner anderen Projekte.
