@@ -1,0 +1,22 @@
+<h2 class="h4 mb-3">Neue Ladung</h2>
+<form class="row g-3">
+  <div class="col-12">
+    <label class="form-label" for="date">Datum</label>
+    <input type="date" class="form-control" id="date" name="date" [(ngModel)]="charging.date">
+  </div>
+  <div class="col-12">
+    <label class="form-label" for="car">Auto</label>
+    <input type="text" class="form-control" id="car" name="car" [(ngModel)]="charging.car" placeholder="z. B. VW ID.4">
+  </div>
+  <div class="col-6">
+    <label class="form-label" for="kwh">Energie (kWh)</label>
+    <input type="number" class="form-control" id="kwh" name="kwh" min="0" step="0.1" [(ngModel)]="charging.kwh">
+  </div>
+  <div class="col-6">
+    <label class="form-label" for="price">Kosten (EUR)</label>
+    <input type="number" class="form-control" id="price" name="price" min="0" step="0.01" [(ngModel)]="charging.price">
+  </div>
+  <div class="col-12">
+    <button type="button" class="btn btn-success" (click)="create()" [disabled]="!isFormValid">Ladung speichern</button>
+  </div>
+</form>
