@@ -20,6 +20,16 @@ npm install
 ng serve
 ```
 
-## KI-Einsatz
+## Zusammenarbeit mit KI
 
-Idee und Thema sind von mir. Den Code hat eine KI (Claude) nach meinen Vorgaben geschrieben, im Stil meiner anderen Projekte.
+Bei diesem Projekt habe ich zum ersten Mal direkt in einem Repository mit einer KI zusammengearbeitet (Claude Code von Anthropic).
+
+**Meine Aufgaben:** Idee und Thema, Vorgaben für Technik und Stil, Git-Ablauf festlegen, Pull Requests mergen.
+
+**Aufgaben der KI:** Code schreiben, Build und Funktionen testen, Commits und Pull Requests erstellen.
+
+**Ablauf:** Jeder Teil hat einen eigenen Branch mit kleinen Commits. Danach kommt er über einen Pull Request in den `main`. So bleibt jeder Schritt nachvollziehbar, und man sieht, was von der KI kommt und was von mir.
+
+![Pull Request mit Commits von Claude, gemergt von Richard](docs/pull-request.png)
+
+Meine anderen Projekte findest du auf meinem [GitHub-Profil](https://github.com/richard-fullstack-dev).
