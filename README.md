@@ -2,6 +2,8 @@
 
 Kleine Übungs-App: Ladungen von Firmenautos erfassen und die Kosten sehen.
 
+Live: https://ladeprotokoll-richard.web.app
+
 ## Funktionen
 
 - Alle Ladungen in einer Tabelle (Datum, Auto, kWh, Kosten)
